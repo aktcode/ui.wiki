@@ -7,6 +7,8 @@ git clone https://github.com/aktcode/ui.git
 
 cd path/to/ui
 
+npm install
+
 npm start
 ```
 That's it!
